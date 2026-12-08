@@ -1,7 +1,28 @@
 // guncelle.py tarafından otomatik oluşturulur. Elle düzenleme.
 window.SITE_VERI = {
- "guncelleme": "22.11.2026 10:37",
+ "guncelleme": "08.12.2026 18:33",
  "haberler": [
+  {
+   "baslik": "TOKİDER Aralık Ayı Sohbet Etkinliği",
+   "tarih": "Aralık 2026",
+   "kategori": "Sohbet",
+   "ozet": "Dernek merkezimizde üyelerimiz, komşularımız ve gençlerimizle bir araya gelerek Aralık ayı sohbet etkinliğimizi gerçekleştirdik.",
+   "soz": "Ey iman edenler! Size \"Meclislerde yer açın\" denilince yer açın ki Allah da size genişlik versin. Size \"Kalkın\" denilince de kalkın ki Allah sizden inananları ve kendilerine ilim verilenleri derecelerle yükseltsin. Allah yaptıklarınızdan haberdardır.",
+   "kaynak": "Mücâdele Suresi, 11. Ayet · Diyanet İşleri Başkanlığı Meali",
+   "arapca": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوٓا۟ إِذَا قِيلَ لَكُمْ تَفَسَّحُوا۟ فِى ٱلْمَجَٰلِسِ فَٱفْسَحُوا۟ يَفْسَحِ ٱللَّهُ لَكُمْ ۖ وَإِذَا قِيلَ ٱنشُزُوا۟ فَٱنشُزُوا۟ يَرْفَعِ ٱللَّهُ ٱلَّذِينَ ءَامَنُوا۟ مِنكُمْ وَٱلَّذِينَ أُوتُوا۟ ٱلْعِلْمَ دَرَجَٰتٍۢ ۚ وَٱللَّهُ بِمَا تَعْمَلُونَ خَبِيرٌۭ",
+   "metin": [
+    "TOKİDER olarak düzenli sürdürdüğümüz aylık sohbet programlarımızın Aralık ayı buluşmasını dernek merkezimizde yoğun ve samimi bir katılımla gerçekleştirdik.",
+    "Yetişkinlere yönelik sohbet halkamızın yanı sıra gençlerimiz ve öğrencilerimiz de hocalarıyla birlikte değerler eğitimi ve sohbet meclisinde bir araya geldi. İkramlar ve muhabbet eşliğinde geçen programa katılan tüm komşularımıza, gençlerimize ve emeği geçen gönüllülerimize teşekkür ederiz."
+   ],
+   "fotolar": [
+    "assets/haberler/00 TOKİDER Aralık Ayı Sohbet Etkinliği/kapak-aralik-sohbet.jpg",
+    "assets/haberler/00 TOKİDER Aralık Ayı Sohbet Etkinliği/aralik-sohbet-01.jpg",
+    "assets/haberler/00 TOKİDER Aralık Ayı Sohbet Etkinliği/aralik-sohbet-02.jpg",
+    "assets/haberler/00 TOKİDER Aralık Ayı Sohbet Etkinliği/aralik-sohbet-03.jpg",
+    "assets/haberler/00 TOKİDER Aralık Ayı Sohbet Etkinliği/aralik-sohbet-04.jpg",
+    "assets/haberler/00 TOKİDER Aralık Ayı Sohbet Etkinliği/aralik-sohbet-05.jpg"
+   ]
+  },
   {
    "baslik": "Ankara İstanbul Çanakkale Gezisi",
    "tarih": "",
